@@ -155,3 +155,7 @@ The script queries the same REST API used by the Broadcom Compatibility Guide po
 
 - [Broadcom Compatibility Guide](https://compatibilityguide.broadcom.com/)
 - [VMware PowerCLI documentation](https://developer.vmware.com/powercli)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
